@@ -10,7 +10,7 @@ pipeline {
      
         stage('Deploy') {
             steps {
-                sh 'cp -f index.html style.css /c/inetpub/MyPortfolio/'
+                sh 'cp -ru /c/ProgramData/Jenkins/.jenkins/workspace/MyPortfolio/* /c/inetpub/MyPortfolio/'
             }
         }
     }
