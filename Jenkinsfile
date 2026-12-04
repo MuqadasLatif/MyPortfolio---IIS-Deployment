@@ -10,7 +10,7 @@ pipeline {
      
         stage('Deploy') {
             steps {
-                sh 'C:\\ProgramData\\Jenkins\\.jenkins\\workspace\\Static-Website-Windows-Server\\* /c/inetpub/MyPortfolio/'
+                sh 'cp -ru * /c/inetpub/MyPortfolio/'
             }
         }
     }
