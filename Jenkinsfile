@@ -10,9 +10,7 @@ pipeline {
 
         stage('Deploy') {
             steps {
-                bat '''
-                xcopy /E /I /Y "C:\Windows\system32\config\systemprofile\AppData\Local\Jenkins\.jenkins\workspace\MyPortfolio" "C:\\inetpub\\MyPortfolio\\"
-                '''
+                bat 'xcopy "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Jenkins\\.jenkins\\workspace\\MyPortfolio" "C:\\inetpub\\MyPortfolio\\" /E /I /Y'
             }
         }
     }
