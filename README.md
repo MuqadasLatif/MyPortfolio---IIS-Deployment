@@ -162,17 +162,6 @@ There is no build stage because HTML and CSS do not need compilation. The job is
 
 ---
 
-## 🔑 Adding GitHub Credentials (Private Repository)
-
-1. **Create a token:** on GitHub, click your profile photo → **Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token (classic)**. Name it, set an expiry, tick the `repo` scope, generate it and copy it (shown only once).
-2. **Add it to Jenkins:** **Manage Jenkins → Credentials → System → Global credentials (unrestricted) → Add Credentials**. Kind: **Username with password**. Username: your GitHub username. Password: the token. ID: `github-pat`. Click **Create**.
-3. **Use it in the job:** open `MyPortfolio-deploy` → **Configure → Pipeline → Pipeline script from SCM → Git**. Keep the repository URL, select `github-pat` under **Credentials**, check the branch is `*/main`, and click **Save**.
-4. **Test:** click **Build Now** and check that **Console Output** ends with `SUCCESS`.
-
-> The token works like a password. Do not share it or put it in the code.
-
----
-
 ## 🧪 End-to-End CI/CD Test
 
 1. Edit `index.html` or `style.css`.
