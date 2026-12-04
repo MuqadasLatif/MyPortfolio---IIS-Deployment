@@ -10,7 +10,9 @@ pipeline {
      
         stage('Deploy') {
             steps {
-                sh 'cp C:\ProgramData\Jenkins\.jenkins\workspace\MyPortfolio * /c/inetpub/MyPortfolio/'
+                bat '''
+                xcopy /E /I /Y C:\\ProgramData\\Jenkins\\.jenkins\\workspace\\MyPortfolio-deploy\\* C:\\inetpub\\MyPortfolio\\
+                '''
             }
         }
     }
