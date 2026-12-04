@@ -120,7 +120,7 @@ Open `index.html` in a browser and check that the CSS is applied.
 
 | Setting | Value |
 |---|---|
-| Site Name | `Static-Website-Portfolio` |
+| Site Name | `MyPortfolio` |
 | Physical Path | `C:\inetpub\MyPortfolio` |
 | Type | HTTP |
 | IP Address | All Unassigned |
@@ -131,7 +131,7 @@ Open `index.html` in a browser and check that the CSS is applied.
 
 | Setting | Value |
 |---|---|
-| Name | `Static-Website-Portfolio` |
+| Name | `DefaultAppPool` |
 | .NET CLR Version | `No Managed Code` |
 | Managed Pipeline | `Integrated` |
 
