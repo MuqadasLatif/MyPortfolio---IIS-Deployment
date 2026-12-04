@@ -29,8 +29,8 @@ The source code is maintained in GitHub. Jenkins takes the latest code from the 
 | Source Control | Git + GitHub |
 | CI/CD | Jenkins |
 | Web Server | Microsoft IIS |
-| IIS Site | `Static-Website-Portfolio` |
-| Application Pool | `Static-Website-Portfolio` |
+| IIS Site | `MyPortfolio` |
+| Application Pool | `DefaultAppPool` |
 | HTTP Port | `8082` |
 | Branch | `main` |
 | License | MIT |
