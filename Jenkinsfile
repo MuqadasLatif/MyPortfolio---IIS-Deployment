@@ -11,8 +11,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 bat '''
-                echo Deploying from %WORKSPACE%
-                xcopy /E /I /Y "%WORKSPACE%\\*" "C:\\inetpub\\MyPortfolio\\"
+                xcopy /E /I /Y "C:\Windows\system32\config\systemprofile\AppData\Local\Jenkins\.jenkins\workspace\MyPortfolio" "C:\\inetpub\\MyPortfolio\\"
                 '''
             }
         }
