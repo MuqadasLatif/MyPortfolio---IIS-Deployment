@@ -2,17 +2,18 @@ pipeline {
     agent any
 
     stages {
-        stage('Checkout') {                         //Optional
+        stage('Checkout') {
             steps {
-                checkout scm          
+                checkout scm
             }
         }
-     
+
         stage('Deploy') {
             steps {
                 bat '''
-                xcopy /E /I /Y C:\Windows\system32\config\systemprofile\AppData\Local\Jenkins\.jenkins\MyPortfolio\* C:\\inetpub\\MyPortfolio\\
-'''
+                echo Deploying from %WORKSPACE%
+                xcopy /E /I /Y "%WORKSPACE%\\*" "C:\\inetpub\\MyPortfolio\\"
+                '''
             }
         }
     }
